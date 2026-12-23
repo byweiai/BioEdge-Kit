@@ -1,0 +1,19 @@
+{
+  "model_name": "BioEdge-Fall (25Hz_3Axis_INT8)",
+  "target_mcu": "ESP32-C3 (RISC-V32IMC @ 160 MHz, FPU-free)",
+  "elderly_adl_fpr_pct": 0.33,
+  "simulated_fall_recall_pct": 92.0,
+  "so3_fpr_drift_pct": 0.0,
+  "chest_f1_pct": 97.31,
+  "wrist_f1_pct": 94.29,
+  "weight_kb": 4.19,
+  "flash_const_kb": 4.94,
+  "static_sram_kb": 50.18,
+  "mcu_kernel_latency_ms": 47.91,
+  "gate_skip_rate_pct": 46.3,
+  "heap_churn_b": 0,
+  "home_wrist_residual_fpr_pct": 0.16,
+  "tier1_tau085_fpr_pct": 0.0,
+  "tier1_tau085_recall_pct": 87.11,
+  "noncontact_backup_configured": true
+}

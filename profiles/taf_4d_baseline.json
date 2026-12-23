@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0.0",
+  "standard_reference": "TAF Smart Elderly Care Aging-Friendly Information Service Environment Technical Requirements",
+  "dimensions": {
+    "d1_cross_age_fidelity": {
+      "max_elderly_adl_fpr_pct": 0.8,
+      "min_simulated_fall_recall_pct": 88.0,
+      "max_so3_fpr_drift_pct": 0.1
+    },
+    "d2_position_robustness": {
+      "max_wrist_vs_chest_f1_drop_pp": 8.0
+    },
+    "d3_edge_efficiency": {
+      "max_weight_kb": 16.0,
+      "max_static_sram_kb": 64.0,
+      "max_mcu_kernel_latency_ms": 80.0,
+      "min_gate_skip_rate_pct": 35.0,
+      "require_zero_heap_churn": true
+    },
+    "d4_recheck_suppression": {
+      "max_home_wrist_residual_fpr_pct": 0.2
+    }
+  },
+  "tiers": {
+    "tier1_active_home": {
+      "label": "Tier 1: Active Home (Precision-First)",
+      "tau": 0.85,
+      "max_elderly_adl_fpr_pct": 0.1,
+      "min_fall_recall_pct": 85.0
+    },
+    "tier2_community_collab": {
+      "label": "Tier 2: Community Collaborative (Balanced)",
+      "tau": 0.5,
+      "max_elderly_adl_fpr_pct": 0.8,
+      "min_fall_recall_pct": 88.0,
+      "max_home_wrist_fpr_pct": 0.2
+    },
+    "tier3_solitary_institution": {
+      "label": "Tier 3: Solitary Senior / Institution (Co-Sensing Backup)",
+      "tau_primary": 0.5,
+      "tau_margin": 0.3,
+      "min_fall_recall_pct": 90.0,
+      "max_elderly_adl_fpr_pct": 0.8,
+      "require_noncontact_backup_for_low_impact": true
+    }
+  }
+}
